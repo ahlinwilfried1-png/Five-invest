@@ -1,0 +1,6 @@
+{
+  "name": "Veloce Invest",
+  "description": "Plateforme d'investissement fintech premium avec gestion de portefeuille mobile money, parrainage, investissements d'actifs et panneau d'administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
